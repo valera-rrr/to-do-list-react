@@ -1,12 +1,109 @@
-# React + Vite
+# To-Do List React 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Простое и функциональное приложение **списка задач (To-Do List)**, построенное на основе **React + Vite**, с управлением данными через **локальный API (db.json5)** и интеграцией CRUD-логики.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌍 Live Demo
 
-## Expanding the ESLint configuration
+👉 *(https://valera-rrr.github.io/to-do-list-react/)*
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Описание проекта
+
+Это приложение представляет собой классическую реализацию To-Do списка:
+
+- Добавление задач
+- Удаление задач
+- Отметка как выполненные
+- Поиск задачи
+- Редактирование существующих задач
+- Сохранение данных через локальный API
+
+Проект построен на **React** с функциональными компонентами и базовым подходом к управлению состоянием (React Hooks).
+
+---
+
+## 🛠 Технологии
+
+В этом проекте используются:
+
+- **React** — UI-библиотека для интерфейса  
+- **Vite** — быстрый сборщик  
+- **JavaScript (ES6+)** — логика и функциональность  
+- **JSON (db.json5)** — простой локальный API   
+- **CSS / SCSS** — стилизация компонентов
+
+---
+
+## 🔁 Работа с API (CRUD)
+
+В приложении реализована стандартная работа с данными через API:
+
+| Действие | Метод | Endpoint |
+|----------|--------|----------|
+| Получить все задачи | GET | `/tasks` |
+| Добавить задачу     | POST | `/tasks` |
+| Обновить задачу     | PUT/PATCH | `/tasks/:id` |
+| Удалить задачу      | DELETE | `/tasks/:id` |
+
+API настроено через локальный JSON-файл (`db.json5`), благодаря чему можно имитировать серверные ответы без backend-сервера (например, с помощью json-server or аналогов).
+
+---
+
+## 🚀 Установка и запуск
+
+1. Клонировать репозиторий:
+
+```bash
+git clone https://github.com/valera-rrr/to-do-list-react.git
+```
+2. Перейти в директорию проекта:
+```bash
+cd to-do-list-react
+```
+3. Установить зависимости:
+```bash
+npm install
+```
+4. Запустить приложение:
+```bash
+npm run dev
+```
+
+---
+
+## 💡 Сценарии использования
+✔ Добавить новую задачу
+
+✔ Отметить задачу как выполненную
+
+✔ Редактировать текст задачи
+
+✔ Удалить задачу
+
+✔ Синхронизация состояния списка с локальным API
+
+---
+
+## 🧠 Что было изучено
+Проект помогает освоить:
+
+- React Hooks (useState, useEffect)
+
+- Работу с локальным API / JSON-данными
+
+- CRUD-операции во frontend
+
+- Vite как современный сборщик
+
+- Компонентный подход к UI
+
+---
+
+## 👤 Автор
+
+Valera
+
+Frontend Developer (Junior / Junior+)
